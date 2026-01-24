@@ -32,7 +32,8 @@
         @keyframes loading { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
         
         /* ========== HEADER ========== */
-        header { position: fixed; top: 0; left: 0; right: 0; padding: 10px 5%; display: flex; justify-content: space-between; align-items: center; z-index: 1000; background: rgba(10,10,10,0.95); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(247, 214, 0, 0.15); }
+        header { position: fixed; top: 0; left: 0; right: 0; padding: 10px 5%; display: flex; justify-content: space-between; align-items: center; z-index: 1000; background: rgba(10,10,10,0.95); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(247, 214, 0, 0.15); gap: 10px; }
+        .header-btn { flex-shrink: 0; white-space: nowrap; }
         .header-logo { height: 60px; border-radius: 50%; box-shadow: 0 0 20px rgba(247, 214, 0, 0.4); transition: all 0.3s; }
         .header-logo:hover { box-shadow: 0 0 30px rgba(247, 214, 0, 0.6); transform: scale(1.05); }
         nav { display: flex; gap: 30px; align-items: center; }
@@ -209,17 +210,18 @@
             .footer-content { flex-direction: column; text-align: center; } 
             .footer-info { text-align: center; } 
             .header-logo { height: 50px; }
-            header .btn { padding: 8px 14px; font-size: 0.7rem; }
+            header .btn { padding: 6px 12px; font-size: 0.65rem; width: auto; flex-shrink: 0; }
             .ba-slide img { max-height: 350px; }
         }
         @media (max-width: 480px) { 
             .hero h1 { font-size: 1.8rem; } 
             .hero-btns { flex-direction: column; gap: 12px; } 
-            .btn { width: 100%; text-align: center; } 
+            .hero-btns .btn { width: 100%; text-align: center; } 
             .advantages-grid { grid-template-columns: 1fr; } 
             .cta-btns { flex-direction: column; } 
+            .cta-btns .btn { width: 100%; }
             .loader-logo { width: 160px; height: 160px; }
-            header .btn { padding: 6px 10px; font-size: 0.65rem; }
+            header .btn { padding: 5px 10px; font-size: 0.6rem; width: auto !important; }
             .gallery-item { width: 240px; height: 180px; }
             .ba-nav { width: 38px; height: 38px; font-size: 1rem; }
         }
@@ -243,7 +245,7 @@
             <a href="#why">Преимущества</a>
             <a href="#contact">Контакты</a>
         </nav>
-        <a href="https://wa.me/77711573241" class="btn btn-sm">Заказать</a>
+        <a href="https://wa.me/77711573241" class="btn btn-sm header-btn">Заказать</a>
         <div class="menu-toggle" onclick="toggleMenu()">
             <span></span><span></span><span></span>
         </div>
@@ -414,14 +416,9 @@
                 <div class="price-item"><span>Диван</span><span class="price-value">от 8 000 ₸</span></div>
                 <div class="price-item"><span>Матрас</span><span class="price-value">от 6 000 ₸</span></div>
                 <div class="price-item"><span>Офисные стулья</span><span class="price-value">от 2 000 ₸</span></div>
-                <div class="price-item"><span>Изголовье кровати</span><span class="price-value">5 000 ₸</span></div>
-                <div class="price-item"><span>Каркас кровати</span><span class="price-value">4 000 ₸</span></div>
-                <div class="price-item"><span>Детская коляска</span><span class="price-value">от 6 000 ₸</span></div>
-                <div class="price-item"><span>Мягкая игрушка</span><span class="price-value">от 6 000 ₸</span></div>
             </div>
         </div>
         <div class="pricing-cta">
-            <p>🎁 АКЦИЯ: Химчистка сухим туманом -50% при заказе уборки!</p>
             <a href="https://wa.me/77711573241" class="btn">Получить расчет</a>
         </div>
     </section>
